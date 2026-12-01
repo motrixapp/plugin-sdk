@@ -34,6 +34,10 @@ manifest, and users see exactly what you asked for at install time.
 
 ## Plugin operations (SDK 2.2.0+)
 
+For the proposed native HLS contract and its host requirements, see
+[HLS resolver results](docs/hls-resolvers.md). SDK types alone do not add
+support to Motrix 2.4.8.
+
 The operations protocol lets a plugin declare a host-rendered form,
 entry points and a sandbox handler. No React or renderer code is required.
 Start with the [authoring guide](docs/operations.md), then the complete

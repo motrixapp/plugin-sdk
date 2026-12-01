@@ -2,6 +2,9 @@
 
 [English](./README.md) | **简体中文**
 
+原生 HLS 契约提案及宿主要求见 [HLS 解析器结果](docs/hls-resolvers.zh-CN.md)。
+仅安装 SDK 类型不会为 Motrix 2.4.8 增加此支持。
+
 为开源下载管理器 [Motrix](https://motrix.app) 编写插件。插件挂载在下载的
 生命周期上 —— 在下载开始前改写 URL、在文件落盘前重命名、在下载完成后做
 后续处理 —— 并运行在一个隔离的 JavaScript 沙箱里,权限模型基于 capability。

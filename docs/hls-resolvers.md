@@ -3,11 +3,13 @@
 English | [简体中文](hls-resolvers.zh-CN.md)
 
 This contract is proposed alongside [Motrix #2583](https://github.com/agalwood/Motrix/issues/2583).
-It requires the corresponding host implementation. Released Motrix 2.4.8
+It requires the corresponding host implementation. Releases through Motrix 2.5.1
 ignores HLS resolver results; new SDK types alone do not add host support.
 Before distribution, set `engines.motrix` to the first host release that ships
-the implementation. The browser bridge must be enabled; remote Extension
-access does not need to be enabled on the Server.
+the implementation. Desktop and Server use the process-lifetime media
+coordinator, including when the browser bridge or remote Extension access is
+disabled. Explicit yt-dlp quality, manual extraction and per-task proxy choices
+retain their existing extraction path; automatic HLS handoff accepts one URL.
 
 ## Register a resolver
 

@@ -3,9 +3,11 @@
 [English](hls-resolvers.md) | 简体中文
 
 此契约与 [Motrix #2583](https://github.com/agalwood/Motrix/issues/2583) 一同提出，
-需要对应的宿主实现。已发布的 Motrix 2.4.8 会忽略 HLS 结果；仅安装 SDK 类型不会
+需要对应的宿主实现。Motrix 2.5.1 及更早版本会忽略 HLS 结果；仅安装 SDK 类型不会
 增加宿主支持。分发前，将 `engines.motrix` 最低版本设为包含此实现的首个版本。
-必须启用 browser bridge；Server 无需启用 remote Extension 访问。
+Desktop 和 Server 使用进程生命周期的 media coordinator，browser bridge 或
+remote Extension 关闭时仍可用。显式 yt-dlp 质量、手动提取和 per-task proxy
+选择保留原有提取路径；自动 HLS 交接只接受一个 URL。
 
 ## 注册解析器
 

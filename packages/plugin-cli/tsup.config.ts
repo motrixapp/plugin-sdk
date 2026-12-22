@@ -14,7 +14,7 @@ export default defineConfig({
   // Inline @motrix/plugin-manifest-schema into the published dist: consumers
   // get zero transitive @motrix deps to resolve. The embedded schema is fixed
   // at build time — schema releases must ship with a matching CLI release
-  // (lockstep rule, see CLAUDE.md).
+  // (lockstep rule, see AGENTS.md).
   noExternal: [/^@motrix\/plugin-manifest-schema$/],
   onSuccess: async () => {
     const { rm, cp } = await import('node:fs/promises')

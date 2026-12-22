@@ -1,7 +1,4 @@
-# CLAUDE.md
-
-This file provides guidance to Claude Code (claude.ai/code) when working with
-code in this repository.
+# AGENTS.md
 
 ## What this repo is
 
@@ -107,6 +104,6 @@ plugin bundles.
 - Conversation language is Chinese; code, commits, identifiers, and file
   names stay in English (workspace-wide convention).
 - README is bilingual: `README.md` (English) + `README.zh-CN.md` (Chinese).
-  Any file with CJK content must be written via a bash heredoc
-  (`cat > file << 'EOF'`), never the `Write` tool — `Write` emits `\uXXXX`
-  escapes instead of literal characters.
+  Use a quoted Bash heredoc (`cat > file <<'EOF'`) for files containing CJK
+  text. Preserve literal UTF-8 characters and check for unintended Unicode
+  escapes.

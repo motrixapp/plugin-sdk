@@ -7,6 +7,21 @@ declare module 'motrix:plugin-api' {
     | JsonValue[]
     | { [k: string]: JsonValue }
 
+  export type HlsResolverPlaylist = {
+    playlist: string
+    baseUrl: string
+  }
+
+  export type HlsResolverResult = HlsResolverPlaylist & {
+    kind: 'hls'
+    audio?: HlsResolverPlaylist
+    headers?: Record<string, string>
+    keyHeaders?: Record<string, string>
+    expiresAt?: number
+    container?: 'mp4' | 'mkv' | 'ts'
+    title?: string
+  }
+
   export interface HookCtxBase {
     readonly schemaVersion: 1
     readonly invocationId: string

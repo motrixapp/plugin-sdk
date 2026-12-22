@@ -1,6 +1,7 @@
 import type {
   AfterCompleteContext,
   DeliveryEnvelopeV1,
+  HlsResolverResult,
   OnErrorContext,
 } from 'motrix:plugin-api'
 
@@ -12,6 +13,11 @@ type Equal<Left, Right> =
     : false
 
 type Assert<Condition extends true> = Condition
+
+type _HlsResolverIsJson = Assert<
+  HlsResolverResult extends import('motrix:plugin-api').JsonValue ? true : false
+>
+type _HlsResolverKind = Assert<Equal<HlsResolverResult['kind'], 'hls'>>
 
 type AfterCompleteHandler = Parameters<
   typeof import('motrix:plugin-api').hooks.afterComplete
